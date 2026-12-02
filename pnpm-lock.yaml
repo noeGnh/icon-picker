@@ -206,8 +206,8 @@ importers:
   packages/react-icon-picker:
     dependencies:
       '@iconify/react':
-        specifier: ^6.0.3
-        version: 6.0.3(react@19.2.8)
+        specifier: ^6.0.4
+        version: 6.0.4(react@19.2.8)
       react-window:
         specifier: ^2.5.3
         version: 2.5.3(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -990,8 +990,8 @@ packages:
   '@iconify-json/simple-icons@1.2.69':
     resolution: {integrity: sha512-T/rhy5n7pzE0ZOxQVlF68SNPCYYjRBpddjgjrJO5WWVRG8es5BQmvxIE9kKF+t2hhPGvuGQFpXmUyqbOtnxirQ==}
 
-  '@iconify/react@6.0.3':
-    resolution: {integrity: sha512-2x7gVs+tpUG75aXYo/0c5wPOqrFy75YSGKmuJZyuHyrHMydzXpI/+i9/USIzWXJL9WWc2BCgPVnGY2FhbeiiDQ==}
+  '@iconify/react@6.0.4':
+    resolution: {integrity: sha512-7nKd1eF52E1QGIl46eDWfMNPuTQHUxsXoK2Evgtu5jr386jCWTuWFLHM9vfsTNbUcKp+uq6ao+3skNUalDhH/w==}
     peerDependencies:
       react: '>=18.0.0'
 
@@ -5277,7 +5277,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/react@6.0.3(react@19.2.8)':
+  '@iconify/react@6.0.4(react@19.2.8)':
     dependencies:
       '@iconify/types': 2.0.0
       react: 19.2.8
