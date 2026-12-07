@@ -35,7 +35,7 @@
     "version": "auto-changelog --template keepachangelog --hide-credit -p && git add CHANGELOG.md"
   },
   "peerDependencies": {
-    "react": "^19.2.6",
+    "react": "^19.3.1",
     "react-dom": "^19.2.6"
   },
   "dependencies": {
@@ -48,12 +48,12 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.6",
     "@types/node": "^26.6.3",
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.5",
     "@types/react-window": "^2.0.0",
     "@vitejs/plugin-react": "^6.3.0",
     "auto-changelog": "^2.7.0",
-    "react": "^19.2.6",
+    "react": "^19.3.1",
     "react-dom": "^19.2.6",
     "terser": "^5.51.4",
     "typescript": "~6.0.3",
