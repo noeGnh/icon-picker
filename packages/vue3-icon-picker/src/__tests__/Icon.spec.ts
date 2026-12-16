@@ -42,4 +42,15 @@ describe('Icon', () => {
     expect(stub.exists()).toBe(true)
     expect(stub.attributes('data-icon')).toBe('tabler:home')
   })
+
+  it('only overrides the colors of the svg when a color is given', async () => {
+    const data = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle r="5"/></svg>'
+
+    const plain = mount(Icon, { props: { data } })
+    expect(plain.find('i').classes()).not.toContain('colored')
+
+    const colored = mount(Icon, { props: { data, color: 'red' } })
+    expect(colored.find('i').classes()).toContain('colored')
+    expect(colored.find('svg').attributes('fill')).toBe('none')
+  })
 })

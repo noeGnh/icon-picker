@@ -41,7 +41,9 @@ const Icon: React.FC<IconProps> = ({
 
   return (
     <i
-      className={`${styles.reactIconPickerIcon} ${restClassName || ''}`}
+      className={[styles.reactIconPickerIcon, color && styles.reactIconPickerIconColored, restClassName]
+        .filter(Boolean)
+        .join(' ')}
       style={
         {
           display: 'inline-block',
