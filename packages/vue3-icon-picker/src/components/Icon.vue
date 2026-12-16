@@ -33,7 +33,7 @@
 </script>
 
 <template>
-  <i v-if="isRawSvg" v-html="sanitizedSvg"></i>
+  <i v-if="isRawSvg" :class="{ colored: props.color }" v-html="sanitizedSvg"></i>
   <IconifyIcon v-else-if="data" :icon="data" :color="props.color" :width="props.size" :height="props.size" />
 </template>
 
@@ -42,7 +42,14 @@
     display: block;
     width: v-bind(size);
     height: v-bind(size);
+  }
+
+  i.colored :deep(svg) {
     color: v-bind(color);
+  }
+
+  /* Outline icons are drawn with strokes: filling them would hide the drawing */
+  i.colored :deep(svg:not([fill='none'])) {
     fill: v-bind(color);
   }
 </style>

@@ -33,4 +33,16 @@ describe('Icon', () => {
     expect(stub).not.toBeNull()
     expect(stub?.getAttribute('data-icon')).toBe('tabler:home')
   })
+
+  it('only overrides the colors of the svg when a color is given', () => {
+    const data = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle r="5"/></svg>'
+
+    const plain = render(<Icon data={data} className="mine" />)
+    expect(plain.container.querySelector('i')?.className).not.toMatch(/colored/i)
+    expect(plain.container.querySelector('i')).toHaveClass('mine')
+
+    const colored = render(<Icon data={data} color="red" />)
+    expect(colored.container.querySelector('i')?.className).toMatch(/colored/i)
+    expect(colored.container.querySelector('svg')).toHaveAttribute('fill', 'none')
+  })
 })
