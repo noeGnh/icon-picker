@@ -33,7 +33,14 @@ export default defineConfig({
     },
     minify: false,
     rollupOptions: {
-      external: ['react', 'react-dom'],
+      // The JSX runtimes must be listed too: they are CommonJS, so bundling them
+      // leaves a `require("react")` in the ESM output that throws in browsers.
+      external: [
+        'react',
+        'react-dom',
+        'react/jsx-runtime',
+        'react/jsx-dev-runtime',
+      ],
       output: {
         exports: 'named',
         globals: {
