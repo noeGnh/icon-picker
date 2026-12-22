@@ -5,10 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v1.0.2](https://github.com/noeGnh/icon-picker/compare/v1.0.1...v1.0.2)
+## [v1.0.3](https://github.com/noeGnh/icon-picker/compare/v1.0.2...v1.0.3)
 
 ### Merged
 
+- fix(react): keep the JSX runtimes out of the bundle [`#235`](https://github.com/noeGnh/icon-picker/pull/235)
+- build(deps): bump vue from 3.5.47 to 3.5.48 [`#234`](https://github.com/noeGnh/icon-picker/pull/234)
+- build(deps-dev): bump eslint-import-resolver-typescript from 4.4.5 to 4.4.6 [`#230`](https://github.com/noeGnh/icon-picker/pull/230)
+- build(deps): bump @iconify/react from 6.0.4 to 6.0.5 [`#231`](https://github.com/noeGnh/icon-picker/pull/231)
+- build(deps-dev): bump vitest from 5.1.0 to 5.1.2 [`#232`](https://github.com/noeGnh/icon-picker/pull/232)
+- build(deps-dev): bump @tsconfig/node22 from 22.0.7 to 22.0.8 [`#233`](https://github.com/noeGnh/icon-picker/pull/233)
+
+### Commits
+
+- build(deps-dev): bump eslint-import-resolver-typescript [`9192191`](https://github.com/noeGnh/icon-picker/commit/9192191c50f52a505115faaa63c329b22349d9af)
+
+## [v1.0.2](https://github.com/noeGnh/icon-picker/compare/v1.0.1...v1.0.2) - 2026-12-16
+
+### Merged
+
+- chore: release 1.0.2 [`#229`](https://github.com/noeGnh/icon-picker/pull/229)
 - fix: keep outline svg icons unfilled [`#228`](https://github.com/noeGnh/icon-picker/pull/228)
 - build(deps): bump vue from 3.5.46 to 3.5.47 [`#223`](https://github.com/noeGnh/icon-picker/pull/223)
 - build(deps): bump @iconify/vue from 5.0.5 to 5.0.6 [`#224`](https://github.com/noeGnh/icon-picker/pull/224)
