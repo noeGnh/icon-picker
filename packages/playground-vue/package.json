@@ -10,7 +10,7 @@
     "deploy": "gh-pages -d dist -b demo-vue"
   },
   "dependencies": {
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue3-icon-picker": "workspace:*"
   },
   "devDependencies": {
